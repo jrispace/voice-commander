@@ -6,8 +6,8 @@ macOS menubar app — Speech-to-text via Groq Whisper, voice-controlled MCP for 
 
 ## Branding
 
-- **Author / Kreye pa:** Sylvenson Richard — CEO, AI Architect & sèvo dèyè tout bagay yo 🧠
-- **Company / Konpayi:** [JRiSpace Technology](https://jrispace.com)
+Sylvenson Richard — sèvo dèyè tout bagay yo 🧠, ak kolaboratè m yo<br>
+[JRiSpace Technology](https://jrispace.com)
 
 ---
 
